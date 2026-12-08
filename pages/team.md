@@ -42,12 +42,12 @@ title: People
     <div class="person-role">Undergraduate researcher</div>
   </div>
   <div class="person">
-    <img class="headshot" src="{{ '/imgs/Cornell_Mascot.jpg' | relative_url }}" alt="Ruth Chukwuanu">
+    <img class="headshot" src="{{ '/imgs/people/Ruth.JPG' | relative_url }}" alt="Ruth Chukwuanu">
     <div class="person-title">Ruth Chukwuanu</div>
     <div class="person-role">Undergraduate researcher</div>
   </div>
   <div class="person">
-    <img class="headshot" src="{{ '/imgs/Cornell_Mascot.jpg' | relative_url }}" alt="Moatapari Agbere">
+    <img class="headshot" src="{{ '/imgs/people/Moatapari_Agbere.JPG' | relative_url }}" alt="Moatapari Agbere">
     <div class="person-title">Moatapari Agbere</div>
     <div class="person-role">Undergraduate researcher</div>
   </div>
@@ -57,7 +57,7 @@ title: People
     <div class="person-role">Undergraduate researcher</div>
   </div>
   <div class="person">
-    <img class="headshot" src="{{ '/imgs/Cornell_Mascot.jpg' | relative_url }}" alt="Nicholas Castillo">
+    <img class="headshot" src="{{ '/imgs/people/Nick.jpeg' | relative_url }}" alt="Nicholas Castillo">
     <div class="person-title">Nicholas Castillo</div>
     <div class="person-role">Undergraduate researcher</div>
   </div>
